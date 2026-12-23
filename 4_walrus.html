@@ -24,7 +24,7 @@ Walrus</title>
 <p>idk</p>
 <br>
 <p>heres an image of a Walrus</p>
-<img src="img/walrus.webp"></img><br>
+<img src="img/walrus8.webp"></img><br>
 <p>and heres a link to the Walrus Wiki:</p>
 <a href="https://en.wikipedia.org/wiki/Walrus" target="_blank">Walrus Wiki</a>
 <br>
@@ -75,9 +75,10 @@ Walrus</title>
             if (index < 0 || index >= anchors.length) return;
 
             anchors[index].scrollIntoView({
-                behavior: "smooth"
+                behavior: "smooth",
+                block: "start"
             });
-        }
+}
 
         document.addEventListener("keydown", (event) => {
             if (!document.body.classList.contains("presentation")) return;

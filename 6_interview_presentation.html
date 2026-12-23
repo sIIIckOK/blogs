@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>
+インタビュー：日本の宗教と文化</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<nav class="navbar">
+<ul class="nav-list">
+<li class="logo"><a href="index.html">sIIIckok</a></li>
+<li class="spacer"></li>
+<li><a href="index.html">Home</a></li>
+<li><a href="https://www.github.com/siiickok/">GitHub</a></li>
+</ul>
+</nav>
+<div class="present-mode-btn"><button> P </button></div>
+
+<div class="page">
+<br>
+<span class="anchor"></span>
+<h1>はじめに</h1>
+<br>
+<img src="img/interview8.webp"></img><p>今回、私たちは日本人の先生方に、クリスマスや結婚式、他の文化や宗教についてインタビューしました。</p>
+<br>
+<p>インタビューを通して、日本人の宗教や文化に対する考え方を知ることを目的としました。</p>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<span class="anchor"></span>
+<h1>クリスマスの過ごし方</h1>
+<br>
+<img src="img/christmas7.jpg"></img><p>- 子どもの頃はよくクリスマスを祝っていた。</p>
+<p>- 大人になると、あまり祝わなくなった。</p>
+<p>- 子どもが小さい頃は祝うが、大きくなると再び祝わなくなる。</p>
+<br>
+<h2>まとめ</h2>
+<p>日本では、クリスマスは宗教的な行事というよりも、子どもや家族のためのイベントとして楽しまれているのではないかと考えられます。</p>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<span class="anchor"></span>
+<h1>どんな結婚式がいいですか？</h1>
+<br>
+<img src="img/japanese-wedding6.jpg"></img><p>- 日本の伝統的な結婚式</p>
+<p>- 結婚式をせず、お金を別のことに使う</p>
+<p>- 自分たちの希望に合った結婚式</p>
+<p>- 親しい人だけの小さなパーティー</p>
+<br>
+<h2>まとめ</h2>
+<p>日本では結婚式は宗教や伝統よりも、個人の好みや価値観によって決められる傾向があると考えられます。</p>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<span class="anchor"></span>
+<br>
+<h1>他の文化や宗教について気になったことはありますか？</h1>
+<br>
+<span class="anchor"></span>
+<br>
+<img src="img/nagasaki-catholic5.jpg"></img><p>厳しすぎる長崎のカトリック文化</p>
+<br>
+<span class="anchor"></span>
+<br>
+<img src="img/nepal-sati4.jpg"></img><p>ネパールのサティ（寡婦殉死の風習）</p>
+<br>
+<span class="anchor"></span>
+<br>
+<img src="img/myanmar-pagoda4.jpg"></img><p>ミャンマーの美しいパゴダ</p>
+<br>
+<span class="anchor"></span>
+<br>
+<img src="img/nepal-flag4.jpg"></img><p>ネパールの国旗の独特な形</p>
+<br>
+<h2>まとめ</h2>
+<p>他の文化や宗教には、自分たちとは違う興味深い習慣や考え方があることが分かりました。</p>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<span class="anchor"></span>
+<h1>予測との比較</h1>
+<br>
+<p>- クリスマス：宗教的な行事だと予測していましたが、実際には家族や子どものためのイベントという印象でした。</p>
+<br>
+<br>
+<p>- 結婚式：伝統や宗教が重視されると思っていましたが、個人の好みを大切にする意見が多くありました。</p>
+<br>
+<br>
+<p>- 他の文化や宗教：自分たちが知らない習慣や文化に興味を持っていることが分かりました。</p>
+<br>
+<h2>まとめ</h2>
+<p>インタビューを通して、予測とは違う意見も多く、日本人の宗教や文化に対する考え方は人それぞれだと分かりました。</p>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+</div>
+<div class="viewport-layer invisible">
+</div>
+<button class="viewport-close-btn invisible">X</button>
+</body>
+</html>
+
+    <script>
+        const $ = (selector) => document.querySelector(selector)
+        const $$ = (selector) => document.querySelectorAll(selector)
+
+        let viewport_layer = $(".viewport-layer")
+
+        viewport_arr = []
+
+        let viewport_close_btn = $(".viewport-close-btn")
+        let viewport_btns = $$(".viewport-btn")
+
+        function open_viewport(e) {
+            let id = parseInt(e.srcElement.id, 10)
+            let element = viewport_arr[id]
+            viewport_layer.innerHTML = element
+            viewport_layer.classList.toggle('invisible')
+            viewport_close_btn.classList.toggle('invisible')
+        }
+
+        function close_viewport(e) {
+            viewport_layer.innerHTML = ''
+            viewport_layer.classList.toggle('invisible')
+            viewport_close_btn.classList.toggle('invisible')
+        }
+
+        for (let i = 0; i < viewport_btns.length; i++) {
+            viewport_btns[i].addEventListener("click", open_viewport)
+        }
+
+        viewport_close_btn.addEventListener("click", close_viewport);
+
+        let anchors = $$(".anchor")
+        let currentAnchor = 0
+
+        function goToAnchor(anchors, index) {
+            if (index < 0 || index >= anchors.length) return;
+
+            anchors[index].scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
+}
+
+        document.addEventListener("keydown", (event) => {
+            if (!document.body.classList.contains("presentation")) return;
+
+            if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+                if (currentAnchor + 1 < anchors.length) currentAnchor += 1;
+            }
+
+            if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+                if (currentAnchor - 1 >= 0) currentAnchor -= 1;
+            }
+            goToAnchor(anchors, currentAnchor)
+        });
+
+        $(".present-mode-btn").onclick = toggle_present;
+
+        function toggle_present() {
+            document.body.classList.toggle("presentation");
+            goToAnchor(anchors, 0)
+        }
+
+    </script>

@@ -74,7 +74,7 @@ Title goes in the first line
 <br>
 <p>you can also use the use code blocks with the "@code" directive like this</p>
 <br>
-<img src="img/code_directive_preview.png"></img><br>
+<img src="img/code_directive_preview8.png"></img><br>
 <br>
 <p>If you put it all together you get can make</p>
 <pre class="code">
@@ -95,7 +95,7 @@ and heres a link to the Walrus Wiki:
 <br>
 <p>Then we get this:</p>
 <br>
-<img src="img/walrus_webpage.png"></img><br>
+<img src="img/walrus_webpage8.png"></img><br>
 <p>Here is the link to the actual page btw:</p>
 <a href="./4_walrus.html" target="_blank">Walrus page</a>
 <br>
@@ -150,9 +150,10 @@ and heres a link to the Walrus Wiki:
             if (index < 0 || index >= anchors.length) return;
 
             anchors[index].scrollIntoView({
-                behavior: "smooth"
+                behavior: "smooth",
+                block: "start"
             });
-        }
+}
 
         document.addEventListener("keydown", (event) => {
             if (!document.body.classList.contains("presentation")) return;
